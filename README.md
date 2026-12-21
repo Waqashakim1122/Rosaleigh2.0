@@ -24,6 +24,8 @@ rosaleigh-website/
 │   └── contact.js          Contact form sending
 ├── assets/
 │   └── images/             Logo, favicon, section photos, ingredient images
+├── 404.html                Page-not-found page
+├── vercel.json             Settings for Vercel (clean URLs, caching)
 ├── .nojekyll               Tells GitHub Pages to serve files as they are
 ├── .gitignore
 └── README.md
@@ -62,10 +64,18 @@ Double-click `index.html` to open it in your browser.
 
 You can also use FTP (for example FileZilla) and upload the same files into `public_html`.
 
-## Put it live on Netlify or Vercel (free, drag and drop)
+## Put it live on Vercel (free, recommended)
 
-- **Netlify:** go to https://app.netlify.com/drop and drag the `rosaleigh-website` folder onto the page.
-- **Vercel:** import the GitHub repository at https://vercel.com/new. No settings are needed.
+1. Go to https://vercel.com/signup and choose **Continue with GitHub** (use the GitHub account that owns this repository).
+2. Click **Add New… → Project**, find **Rosaleigh2.0** and click **Import**.
+3. Leave every setting as it is (Framework Preset: **Other**, no build command) and click **Deploy**.
+4. In about 30 seconds you get a live link such as `https://rosaleigh2-0.vercel.app`.
+
+From then on, every change pushed to GitHub updates the live site automatically. Changes on other branches get their own preview link. To use your own domain, open the project on Vercel and go to **Settings → Domains**.
+
+## Put it live on Netlify (free, drag and drop)
+
+Go to https://app.netlify.com/drop and drag the project folder onto the page.
 
 ## Editing
 
