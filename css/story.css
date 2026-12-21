@@ -1,0 +1,82 @@
+/* Rosaleigh — Story page (loads after style.css) */
+
+/* Top bar + solid navy header */
+.top.dark{background:#0d2238;color:#fff}
+.top.dark li{border-color:rgba(255,255,255,.35);display:flex;align-items:center;gap:8px}
+.top.dark svg{width:17px;height:17px;fill:none;stroke:#e6c48f;stroke-width:1.4}
+.site-header{background:var(--navy);position:relative;z-index:5}
+.site-header .nav{padding-top:16px;padding-bottom:16px}
+.site-header .menu a,.site-header .icons,.site-header .burger{color:#fff}
+.site-header .menu a{display:inline-flex;align-items:center;gap:5px}
+.site-header .menu a.active::after{transform:scaleX(1)}
+.site-header .menu .caret{width:9px;height:9px;stroke:currentColor;fill:none;stroke-width:1.6}
+.site-header .icons .count{background:#e6c48f;color:var(--navy);font-weight:600}
+@media(max-width:960px){.site-header .menu{background:var(--navy)}.site-header .menu a{border-color:rgba(255,255,255,.15)}}
+
+/* Shared story bits */
+.num{font:500 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
+.st h2{font:italic 400 clamp(32px,3.3vw,44px)/1.1 var(--serif);color:var(--navy);margin:0 0 12px}
+.st p{margin:0 0 14px;font-size:15.5px;line-height:1.6;color:var(--ink)}
+.st .lead{font-size:17px;margin-bottom:18px}
+.st{background:linear-gradient(180deg,#f7f1ea,#f3ebe2)}
+
+/* Hero */
+.s-hero{background:#efe9e2 url(../assets/images/story-hero.jpg) 70% center/cover no-repeat;min-height:clamp(400px,30vw,480px);display:flex;align-items:center}
+.s-hero .inner{max-width:420px;padding:44px 0}
+.s-hero h1{font:italic 400 clamp(42px,4.5vw,60px)/1.05 var(--serif);color:var(--navy);margin:0 0 22px}
+.s-hero p{font-size:17px;line-height:1.5;margin:0 0 22px;max-width:330px}
+.s-hero .ghost{color:var(--navy);font-size:13px;padding:11px 22px}
+.s-hero .ghost:hover{background:var(--navy);color:#fff}
+@media(max-width:700px){.s-hero{background-position:78% center;align-items:flex-start;min-height:560px}.s-hero .inner{background:rgba(247,241,234,.82);padding:26px;margin-top:24px}}
+
+/* 01 Beginning */
+.begin .grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:clamp(24px,4.5vw,48px);align-items:center;padding-block:16px 22px;border-bottom:1px solid #e4d8ca}
+.begin img{width:100%;aspect-ratio:449/196;object-fit:cover}
+.begin .copy{max-width:470px}
+@media(max-width:820px){.begin .grid{grid-template-columns:1fr;padding-block:20px 36px}}
+
+/* 02 Craft */
+.craft-top{background:#f3ece3 url(../assets/images/story-craft.jpg) center/cover no-repeat;min-height:clamp(240px,16.3vw,280px);display:flex;align-items:center;margin-top:22px}
+.craft-top .copy{max-width:520px;padding:28px 0}
+.craft-top h2{white-space:nowrap}
+.pillars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid #e4d8ca}
+.pillars li{text-align:center;padding:22px 16px 26px;border-left:1px solid #d8cabb;margin-block:14px}
+.pillars li:first-child{border:0}
+.pillars svg{width:36px;height:36px;fill:none;stroke:var(--ink);stroke-width:1.2;margin:0 auto 12px;display:block}
+.pillars span{font-size:14.5px;line-height:1.45}
+@media(max-width:820px){.craft-top{background-position:75% center;align-items:flex-start}.craft-top h2{white-space:normal}.craft-top .copy{background:rgba(247,241,234,.82);padding:22px;margin:20px 0}.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.pillars li:nth-child(3){border:0}}
+
+/* 03 Standards */
+.standards .grid{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(20px,3vw,32px);align-items:center;padding-block:16px 18px}
+.standards img{width:100%;height:100%;min-height:190px;object-fit:cover}
+.standards h2{white-space:nowrap}
+.cards{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.cards li{background:#efe3d6;text-align:center;padding:16px 8px 14px}
+.cards h3{font:500 16.5px/1.2 var(--sans);color:var(--ink);margin:0 0 10px}
+.cards h3::after{content:"";display:block;width:26px;height:1px;background:var(--ink);margin:10px auto 0}
+.cards p{margin:0;font-size:13.5px;line-height:1.45}
+@media(max-width:960px){.standards h2{white-space:normal}}
+@media(max-width:820px){.standards .grid{grid-template-columns:1fr}.standards img{aspect-ratio:16/9;height:auto}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 04 Team note */
+.team .grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);align-items:stretch;gap:0;padding-top:8px}
+.team .copy{padding:26px clamp(18px,3vw,40px) 24px 0;max-width:420px}
+.team .copy h2{white-space:nowrap}
+.team img{width:100%;height:100%;min-height:240px;object-fit:cover}
+.sign{font:italic 400 22px/1.2 var(--serif);color:var(--navy);margin-top:6px}
+.team .bleed{margin-right:calc(-1 * clamp(18px,5vw,64px))}
+@media(max-width:820px){.team .grid{grid-template-columns:1fr}.team .copy h2{white-space:normal}.team .bleed{margin-inline:calc(-1 * clamp(18px,5vw,64px))}}
+
+/* Closing CTA */
+.cta{background:#1d3e62 url(../assets/images/story-cta.jpg) center/cover no-repeat;text-align:center;color:#fff;padding:clamp(40px,4vw,58px) 0 clamp(44px,4.4vw,64px)}
+.cta h2{font:italic 400 clamp(32px,3.3vw,44px)/1.1 var(--serif);margin:0 0 14px;color:#fff}
+.cta p{margin:0 0 20px;font-size:16px;color:#eef2f6}
+.cta .ghost{color:#fff;font-size:13px;padding:11px 22px}
+.cta .ghost:hover{background:#fff;color:var(--navy)}
+
+/* Story page: wider content, like the design */
+.story .wrap{max-width:1480px;padding-inline:clamp(18px,3.7vw,56px)}
+.story .site-header .menu{gap:clamp(16px,2.6vw,40px)}
+.story .site-header .menu a{white-space:nowrap;font-size:13px}
+.story .team .bleed{margin-right:calc(-1 * clamp(18px,3.7vw,56px))}
+@media(max-width:820px){.story .team .bleed{margin-inline:calc(-1 * clamp(18px,3.7vw,56px))}}

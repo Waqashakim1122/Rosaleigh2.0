@@ -7,8 +7,10 @@ Home page for the Rosaleigh skincare brand. It is a static website: plain HTML, 
 ```
 rosaleigh-website/
 ├── index.html              Home page
+├── story.html              Our Story / Heritage page
 ├── css/
-│   └── style.css           All styles (one section per page block)
+│   ├── style.css           Shared styles + home page
+│   └── story.css           Story page styles
 ├── js/
 │   └── main.js             Ingredient list + mobile menu
 ├── assets/
@@ -18,7 +20,7 @@ rosaleigh-website/
 └── README.md
 ```
 
-New pages (shop.html, our-science.html, the-ritual.html, heritage.html …) go in the main folder next to `index.html`. They use the same `css/style.css` and `js/main.js`.
+New pages (shop.html, our-science.html, the-ritual.html …) go in the main folder next to `index.html`. They use the same `css/style.css` and `js/main.js`.
 
 ## View it on your computer
 
