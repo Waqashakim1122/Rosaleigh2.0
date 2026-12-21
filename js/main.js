@@ -18,4 +18,16 @@
     b.setAttribute('aria-expanded', open);
   });
   if (m) m.addEventListener('click', e => { if (e.target.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', false); } });
+
+  // Bag counter shared by every page (kept in this browser only)
+  const KEY = 'rosaleigh-bag';
+  const read = () => { try { return parseInt(localStorage.getItem(KEY), 10) || 0; } catch (e) { return 0; } };
+  const show = n => document.querySelectorAll('.icons .count').forEach(c => {
+    c.textContent = n;
+    const a = c.closest('a'); if (a) a.setAttribute('aria-label', 'Bag, ' + n + (n === 1 ? ' item' : ' items'));
+  });
+  window.RosaleighBag = {
+    add(q) { const n = read() + q; try { localStorage.setItem(KEY, n); } catch (e) {} show(n); }
+  };
+  show(read());
 }

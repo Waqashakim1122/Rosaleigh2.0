@@ -1,0 +1,35 @@
+/* Rosaleigh — shared styles for inner pages (Story, Shop, Contact). Loads after style.css */
+
+/* Top bar + solid navy header */
+.top.dark{background:#0d2238;color:#fff}
+.top.dark li{border-color:rgba(255,255,255,.35);display:flex;align-items:center;gap:8px}
+.top.dark svg{width:17px;height:17px;fill:none;stroke:#e6c48f;stroke-width:1.4}
+.site-header{background:var(--navy);position:relative;z-index:5}
+.site-header .nav{padding-top:16px;padding-bottom:16px}
+.site-header .menu a,.site-header .icons,.site-header .burger{color:#fff}
+.site-header .menu a{display:inline-flex;align-items:center;gap:5px}
+.site-header .menu a.active::after{transform:scaleX(1)}
+.site-header .menu .caret{width:9px;height:9px;stroke:currentColor;fill:none;stroke-width:1.6}
+.site-header .icons .count{background:#e6c48f;color:var(--navy);font-weight:600}
+@media(max-width:1080px){.site-header .menu{background:var(--navy)}.site-header .menu a{border-color:rgba(255,255,255,.15)}}
+
+/* Inner pages: wider content */
+.inner .wrap{max-width:1480px;padding-inline:clamp(18px,3.7vw,56px)}
+.inner .site-header .menu{gap:clamp(16px,2.6vw,40px)}
+.inner .site-header .menu a{white-space:nowrap;font-size:13px}
+
+/* Shared inner-page pieces */
+.num{font:500 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
+.page-hero{display:flex;align-items:center;background-size:cover;background-repeat:no-repeat;min-height:clamp(300px,24vw,400px)}
+.page-hero .inner-copy{max-width:460px;padding:40px 0}
+.page-hero h1{font:italic 400 clamp(42px,4.5vw,60px)/1.05 var(--serif);color:var(--navy);margin:0 0 16px}
+.page-hero p{font-size:17px;line-height:1.5;margin:0;max-width:380px}
+.crumbs{font-size:13px;color:var(--muted);margin:0 0 18px}
+.crumbs a:hover{color:var(--navy);text-decoration:underline}
+@media(max-width:700px){.page-hero{align-items:flex-start;min-height:420px}.page-hero .inner-copy{background:rgba(247,241,234,.85);padding:24px;margin-top:24px}}
+.cta{background:#1d3e62 url(../assets/images/story-cta.jpg) center/cover no-repeat;text-align:center;color:#fff;padding:clamp(40px,4vw,58px) 0 clamp(44px,4.4vw,64px)}
+.cta h2{font:italic 400 clamp(32px,3.3vw,44px)/1.1 var(--serif);margin:0 0 14px;color:#fff}
+.cta p{margin:0 0 20px;font-size:16px;color:#eef2f6}
+.cta .ghost{color:#fff;font-size:13px;padding:11px 22px}
+.cta .ghost:hover{background:#fff;color:var(--navy)}
+@media(max-width:640px){.top.dark li:not(:first-child){display:none}}

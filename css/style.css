@@ -31,7 +31,8 @@ header{position:relative;z-index:2}
 .logo b{font:500 clamp(24px,2.6vw,32px)/1 var(--serif);letter-spacing:.14em}
 .logo b sup{font-size:.35em;letter-spacing:0;vertical-align:super}
 .logo small{font:400 10px/1 var(--sans);letter-spacing:.42em;margin-top:6px;padding-left:.42em}
-.menu{display:flex;gap:clamp(18px,3vw,44px);list-style:none;margin:0;padding:0}
+.menu{display:flex;gap:clamp(16px,2.2vw,36px);list-style:none;margin:0;padding:0}
+.menu a{white-space:nowrap}
 .menu a{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--navy);position:relative;padding:6px 0}
 .menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
 .menu a:hover::after{transform:scaleX(1)}
@@ -46,7 +47,7 @@ header{position:relative;z-index:2}
 .hero h1{font:400 clamp(38px,4.4vw,58px)/1.06 var(--serif);color:var(--navy);margin:0 0 24px}
 .hero h1 em{font-style:italic}
 .hero p{font-size:clamp(15px,1.3vw,17px);color:var(--ink);margin:0 0 30px;max-width:340px;line-height:1.6}
-@media(max-width:960px){
+@media(max-width:1080px){
   .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(245,238,230,.97);padding:8px clamp(18px,5vw,64px) 18px;box-shadow:0 14px 30px rgba(15,42,68,.12)}
   .menu.open{display:flex}
   .menu a{display:block;padding:14px 0;border-bottom:1px solid #e2d6c8}

@@ -7,12 +7,19 @@ Home page for the Rosaleigh skincare brand. It is a static website: plain HTML, 
 ```
 rosaleigh-website/
 ├── index.html              Home page
-├── story.html              Our Story / Heritage page
+├── story.html              Our Story page
+├── shop.html               Shop All page (product grid, filters, sort)
+├── contact.html            Contact Us page (contact details + form)
 ├── css/
 │   ├── style.css           Shared styles + home page
-│   └── story.css           Story page styles
+│   ├── inner.css           Navy header + shared parts of inner pages
+│   ├── story.css           Story page
+│   ├── shop.css            Shop All page
+│   └── contact.css         Contact page
 ├── js/
-│   └── main.js             Ingredient list + mobile menu
+│   ├── main.js             Mobile menu, bag counter, ingredient list
+│   ├── shop.js             Product list, filters and sorting
+│   └── contact.js          Contact form sending
 ├── assets/
 │   └── images/             Logo, favicon, section photos, ingredient images
 ├── .nojekyll               Tells GitHub Pages to serve files as they are
@@ -20,7 +27,7 @@ rosaleigh-website/
 └── README.md
 ```
 
-New pages (shop.html, our-science.html, the-ritual.html …) go in the main folder next to `index.html`. They use the same `css/style.css` and `js/main.js`.
+New pages (our-science.html, the-ritual.html …) go in the main folder next to `index.html`. They use the same `css/style.css` and `js/main.js`.
 
 ## View it on your computer
 
@@ -64,5 +71,22 @@ You can also use FTP (for example FileZilla) and upload the same files into `pub
 - **Colours and fonts:** edit the variables at the top of `css/style.css` (`--navy`, `--gold`, `--cream` …).
 - **Photos:** replace files in `assets/images/` and keep the same file names. Keep them at around 2000–2600 px wide, saved as JPG.
 - **Ingredients:** edit the list at the top of `js/main.js`.
+- **Products and prices:** edit the list at the top of `js/shop.js`. Product photos are `assets/images/product-<id>.jpg`. The current names, sizes and prices are placeholders: replace them with your real ones.
+- **Contact details:** in `contact.html`, edit the block marked `REPLACE THESE DETAILS` (email, telephone, studio). The email and phone number there are placeholders. Also change `care@rosaleigh.com` in `js/contact.js`.
+
+## Make the contact form send emails
+
+A static site can't send email by itself, so the form uses Formspree (free plan available):
+
+1. Sign up at https://formspree.io and create a new form with the email address where you want to receive messages.
+2. Formspree gives you a form ID such as `xyzabcd`.
+3. In `contact.html`, find `https://formspree.io/f/YOUR_FORM_ID` and replace `YOUR_FORM_ID` with your ID.
+4. Push the change. Messages sent from the page will now arrive in your inbox.
+
+Until this is done, the form shows a note asking visitors to email you instead.
+
+## The bag
+
+"Add to Bag" on the Shop page updates the bag counter in the header, and the count is remembered in the visitor's browser. There is no real checkout yet. For real orders you can connect a shop platform later (for example Shopify Buy Button, Snipcart or Stripe Payment Links).
 
 Fonts (Cormorant Garamond and Jost) load from Google Fonts, so an internet connection is needed to see the exact typefaces.
