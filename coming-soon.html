@@ -4,406 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rosaleigh — Coming Soon</title>
-<meta name="description" content="Rosaleigh — advanced British skincare is coming soon. Find your skin ritual and join the waitlist for early access.">
+<meta name="description" content="Rosaleigh — advanced British skincare. Our new website is coming soon.">
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <style>
-:root{--navy:#0f2a44;--navy2:#163b5c;--gold:#b08a57;--gold2:#e6c48f;--cream:#f7f1ea;--ink:#1d2a36;--muted:#4b5662;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost','Helvetica Neue',Arial,sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);background:var(--cream);overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin:0 0 16px}
+:root{--navy:#0f2a44;--gold:#b08a57;--ink:#1d2a36}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:16px/1.6 'Jost','Helvetica Neue',Arial,sans-serif;color:var(--ink);background:#cfd9e3 url(/assets/images/hero.jpg) 72% center/cover no-repeat;-webkit-font-smoothing:antialiased}
+.page{min-height:100%;display:flex;flex-direction:column;background:linear-gradient(90deg,rgba(240,241,243,.9) 0%,rgba(240,241,243,.7) 40%,rgba(240,241,243,0) 62%)}
+header,footer{padding:28px clamp(20px,5vw,72px)}
+header img{height:clamp(32px,3.4vw,44px);width:auto;display:block}
+main{flex:1;display:flex;align-items:center;padding:20px clamp(20px,5vw,72px) 40px}
+.box{max-width:520px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin-bottom:20px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
-h2{font:italic 400 clamp(34px,3.6vw,48px)/1.08 var(--serif);color:var(--navy);margin:0 0 12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:52px;padding:0 28px;font:500 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--navy);cursor:pointer;transition:background .3s,color .3s,transform .3s}
-.btn svg{width:18px;height:10px;transition:transform .3s}
-.btn:hover svg{transform:translateX(4px)}
-.solid{background:var(--navy);color:#fff}.solid:hover{background:var(--navy2)}
-.line{background:transparent;color:var(--navy)}.line:hover{background:var(--navy);color:#fff}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+h1{font:italic 400 clamp(44px,5.4vw,72px)/1.04 'Cormorant Garamond',Georgia,serif;color:var(--navy);margin-bottom:22px}
+p.lead{font-size:clamp(16px,1.4vw,18px);max-width:420px;margin-bottom:30px}
+.line{width:60px;height:1px;background:var(--gold);margin-bottom:22px}
+.small{font-size:14px;color:#4b5662;letter-spacing:.04em}
+footer{font-size:13px;color:#4b5662}
+.status{display:flex;align-items:center;gap:12px;margin:0 0 14px;font:italic 400 clamp(20px,1.8vw,24px)/1.3 'Cormorant Garamond',Georgia,serif;color:var(--navy);min-height:1.3em}
+.tick{width:9px;height:9px;flex:none;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+#msg{transition:opacity .6s ease,transform .6s ease}
+#msg.out{opacity:0;transform:translateY(8px)}
+@media(max-width:700px){
+  body{background-color:#e4e8ec;background-size:auto 44vh;background-position:66% 100%}
+  .page{background:linear-gradient(180deg,#eef0f2 0%,#eef0f2 52%,rgba(238,240,242,0) 64%)}
+  main{align-items:flex-start;padding-top:30px}
+  footer{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+}
+@media (prefers-reduced-motion:reduce){.dot,.tick{animation:none}#msg{transition:none}}
 </style>
 </head>
 <body>
-
-<!-- ================= HERO ================= -->
-<style>
-.hero{position:relative;min-height:clamp(600px,48vw,820px);display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(180deg,#d6dde5 0%,#e6e5e2 55%,#d9d1c7 100%)}
-.hero .bg{position:absolute;inset:-20px;background:url(/assets/images/hero.jpg) 74% center/cover no-repeat;transition:transform .25s ease-out;will-change:transform}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(240,241,243,.92) 0%,rgba(240,241,243,.72) 38%,rgba(240,241,243,0) 60%)}
-#sparkle{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.top{position:relative;z-index:2;width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:26px}
-.top img{height:clamp(32px,3.2vw,42px);width:auto}
-.top nav{display:flex;gap:clamp(16px,2.6vw,36px)}
-.top nav a{font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);position:relative;padding:6px 0}
-.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
-.top nav a:hover::after{transform:scaleX(1)}
-.hero-main{position:relative;z-index:2;flex:1;width:100%;display:flex;align-items:center;padding-bottom:70px}
-.hero-copy{max-width:min(560px,42vw)}
-@media(max-width:760px){.hero-copy{max-width:none}}
-.hero h1{font:italic 400 clamp(46px,5.6vw,80px)/1.02 var(--serif);color:var(--navy);margin:0 0 22px}
-.hero h1 .w{display:inline-block;opacity:0;transform:translateY(30px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes up{to{opacity:1;transform:none}}
-.hero .lead{font-size:clamp(16px,1.35vw,18.5px);max-width:440px;margin:0 0 30px}
-.count{display:flex;gap:10px;margin:0 0 30px}
-.count[hidden]{display:none}
-.count div{min-width:76px;padding:12px 8px 10px;text-align:center;background:rgba(255,255,255,.6);backdrop-filter:blur(6px);border:1px solid rgba(176,138,87,.35)}
-.count b{display:block;font:500 34px/1 var(--serif);color:var(--navy)}
-.count span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.ctas{display:flex;gap:14px;flex-wrap:wrap}
-.scroll-cue{position:absolute;z-index:2;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--navy)}
-.scroll-cue i{width:1px;height:38px;background:linear-gradient(var(--navy),transparent);animation:cue 2s infinite}
-@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.hint{position:absolute;z-index:2;right:clamp(20px,4.5vw,64px);bottom:26px;margin:0;font-size:12.5px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.45);letter-spacing:.06em}
-@media(max-width:760px){
-  .hero{min-height:100svh}
-  .top nav{display:none}
-  .hero .bg{background-size:auto 46vh;background-position:66% 100%;background-color:#e4e8ec;inset:0}
-  .hero .shade{background:linear-gradient(180deg,#eef0f2 0%,#eef0f2 55%,rgba(238,240,242,0) 68%)}
-  .hero-main{align-items:flex-start;padding-top:10px;padding-bottom:48vh}
-  .count div{min-width:0;flex:1}
-  .scroll-cue,.hint{display:none}
-}
-</style>
-<section class="hero" id="top">
-  <div class="bg" id="bg"></div>
-  <div class="shade"></div>
-  <canvas id="sparkle" aria-hidden="true"></canvas>
-  <header class="wrap top">
-    <img src="/assets/images/logo.png" alt="Rosaleigh">
-    <nav aria-label="Page sections">
-      <a href="#quiz">Find Your Ritual</a>
-      <a href="#actives">Meet the Actives</a>
-      <a href="#join">Join the Waitlist</a>
-    </nav>
-  </header>
-  <div class="wrap hero-main">
-    <div class="hero-copy">
+<div class="page">
+  <header><img src="/assets/images/logo.png" alt="Rosaleigh"></header>
+  <main>
+    <div class="box">
       <p class="eyebrow"><span class="dot"></span>Coming Soon</p>
-      <h1><span class="w">Something</span> <span class="w" style="animation-delay:.12s">Beautiful</span> <span class="w" style="animation-delay:.24s">Is</span> <span class="w" style="animation-delay:.36s">Coming</span></h1>
-      <p class="lead">Advanced British skincare, uniting clinically researched actives with the restorative power of nature. Our new home is being carefully crafted.</p>
-      <div class="count" id="count" hidden>
-        <div><b id="cd-d">0</b><span>Days</span></div>
-        <div><b id="cd-h">0</b><span>Hours</span></div>
-        <div><b id="cd-m">0</b><span>Minutes</span></div>
-        <div><b id="cd-s">0</b><span>Seconds</span></div>
-      </div>
-      <div class="ctas">
-        <a href="#quiz" class="btn solid">Find Your Ritual <svg viewBox="0 0 18 10" fill="none" stroke="currentColor"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a>
-        <a href="#join" class="btn line">Join the Waitlist</a>
-      </div>
+      <h1>Something Beautiful Is Coming</h1>
+      <p class="lead">Our new website is being carefully crafted. Advanced British skincare, made with purpose, will be here very soon.</p>
+      <div class="line"></div>
+      <p class="status" aria-live="polite"><span class="tick"></span><span id="msg">Sourcing the finest ingredients</span></p>
+      <p class="small">Thank you for your patience.</p>
     </div>
-  </div>
-  <p class="hint">Move your cursor to catch the light ✦</p>
-  <a href="#quiz" class="scroll-cue" aria-label="Scroll down">Discover<i></i></a>
-</section>
-
-<!-- ================= QUIZ ================= -->
-<style>
-.quiz{padding:clamp(60px,7vw,100px) 0;background:linear-gradient(180deg,#f7f1ea,#f1e8dd)}
-.quiz .head{text-align:center;max-width:620px;margin:0 auto 34px}
-.quiz .head p:not(.eyebrow){margin:0;font-size:16.5px}
-.qcard{max-width:860px;margin:0 auto;background:#fbf7f2;border:1px solid #eadfd2;box-shadow:0 30px 60px rgba(15,42,68,.08);padding:clamp(24px,4vw,52px)}
-.prog{display:flex;align-items:center;gap:14px;margin-bottom:26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.bar{flex:1;height:2px;background:#e6dacb;position:relative;overflow:hidden}
-.bar i{position:absolute;inset:0;background:var(--gold);transform-origin:left;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.q h3{font:italic 400 clamp(26px,2.6vw,34px)/1.15 var(--serif);color:var(--navy);margin:0 0 22px;text-align:center}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.opts button{display:flex;align-items:center;gap:14px;text-align:left;font:16px/1.35 var(--sans);color:var(--ink);background:#fff;border:1px solid #ddccb8;padding:16px 18px;min-height:64px;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
-.opts button:hover{border-color:var(--navy);transform:translateY(-2px)}
-.opts button b{font:italic 500 22px/1 var(--serif);color:var(--gold);width:22px;flex:none}
-.q{animation:fade .5s ease}
-@keyframes fade{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
-.qback{margin-top:20px;background:none;border:0;font:13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);cursor:pointer;padding:10px 0}
-.qback:hover{color:var(--navy)}
-.result{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center;animation:fade .6s ease}
-.orbs{position:relative;aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(circle,#fff 0%,#f0e4d4 55%,#e3cfb4 100%)}
-.orbs img{width:58%;clip-path:circle(42% at 50% 50%);animation:float 5s ease-in-out infinite}
-.orbs img.second{position:absolute;width:30%;right:8%;bottom:8%;animation-delay:-2.5s}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.result h3{font:italic 400 clamp(30px,3vw,42px)/1.1 var(--serif);color:var(--navy);margin:0 0 6px}
-.result .tag{color:var(--gold);font-size:17px;margin:0 0 14px}
-.result p{margin:0 0 14px}
-.result .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-@media(max-width:640px){.opts{grid-template-columns:1fr}.result{grid-template-columns:1fr}.orbs{max-width:260px;margin:0 auto;width:100%}}
-</style>
-<section class="quiz" id="quiz">
-  <div class="wrap">
-    <div class="head reveal">
-      <p class="eyebrow"><span class="dot"></span>Find Your Ritual</p>
-      <h2>Which Rosaleigh Actives Suit You?</h2>
-      <p>Answer three quick questions and discover the ingredients made for your skin.</p>
-    </div>
-    <div class="qcard reveal" id="qcard" aria-live="polite"></div>
-  </div>
-</section>
-
-<!-- ================= ACTIVES ================= -->
-<style>
-.actives{padding:clamp(60px,7vw,100px) 0;background:#2a5179 url(/assets/images/science.jpg) center/cover no-repeat;text-align:center}
-.actives h2{color:#fff}
-.actives .eyebrow{color:#fff}
-.actives .sub{color:#eef2f6;margin:0 auto 40px;max-width:520px}
-.flip{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-.flip li{perspective:900px}
-.flip button{position:relative;display:block;width:100%;aspect-ratio:3/4;border:0;padding:0;background:none;cursor:pointer;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1);font:inherit;color:inherit}
-.flip button[aria-pressed=true]{transform:rotateY(180deg)}
-@media(hover:hover){.flip li:hover button{transform:rotateY(180deg)}}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px 12px;gap:12px}
-.front{background:rgba(251,247,242,.85);backdrop-filter:blur(6px)}
-.front img{width:62%;clip-path:circle(42% at 50% 50%);animation:float 6s ease-in-out infinite}
-.front b{font:500 14px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--navy)}
-.front small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.rear{transform:rotateY(180deg);background:var(--navy);color:#fff;text-align:center}
-.rear b{font:italic 400 26px/1 var(--serif);color:var(--gold2)}
-.rear span{font-size:14px;line-height:1.5;color:#e6ecf2}
-@media(max-width:960px){.flip{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:520px){.flip{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="actives" id="actives">
-  <div class="wrap">
-    <p class="eyebrow reveal"><span class="dot"></span>Meet the Actives</p>
-    <h2 class="reveal">Six Ingredients, One Ritual</h2>
-    <p class="sub reveal">Hover over or tap each active to reveal what it does for your skin.</p>
-    <ul class="flip reveal" id="flip"></ul>
-  </div>
-</section>
-
-<!-- ================= WAITLIST ================= -->
-<style>
-.join{padding:clamp(60px,7vw,100px) 0;background:linear-gradient(180deg,#f1e8dd,#f7f1ea)}
-.jcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#fbf7f2;border:1px solid #eadfd2;box-shadow:0 30px 60px rgba(15,42,68,.08);overflow:hidden}
-.jpic{background:url(/assets/images/collection.jpg) 82% center/cover no-repeat;min-height:340px}
-.jbody{padding:clamp(28px,4.5vw,60px)}
-.perks{list-style:none;margin:18px 0 24px;padding:0}
-.perks li{display:flex;gap:12px;align-items:center;margin:8px 0;font-size:15.5px}
-.perks svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--gold);stroke-width:1.6}
-.jform{display:flex;gap:10px;flex-wrap:wrap}
-.jform input[type=email]{flex:1 1 240px;height:52px;font:16px var(--sans);padding:0 16px;border:1px solid #d6c6b4;background:#fff;color:var(--ink);border-radius:0}
-.jform input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 2px rgba(176,138,87,.35)}
-.jform .btn{flex:0 0 auto}
-.sr{position:absolute;left:-9999px}
-.jmsg{margin:12px 0 0;font-size:14.5px;min-height:1px}
-.jmsg.ok{color:#2f6b45}.jmsg.err{color:#a3342b}
-.small{font-size:13px;color:var(--muted);margin-top:14px}
-@media(max-width:820px){.jcard{grid-template-columns:1fr}.jpic{min-height:220px}}
-</style>
-<section class="join" id="join">
-  <div class="wrap">
-    <div class="jcard reveal">
-      <div class="jpic" role="img" aria-label="Rosaleigh EGF Fusion serum and Radiance+ Nourish Cream"></div>
-      <div class="jbody">
-        <p class="eyebrow"><span class="dot"></span>Join the Waitlist</p>
-        <h2>Be the First to Know</h2>
-        <p>Join The Rosaleigh Circle and we'll let you know the moment we launch.</p>
-        <ul class="perks">
-          <li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Early access to the full collection</li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Launch news and skincare rituals</li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Complimentary UK delivery over £75</li>
-        </ul>
-        <!-- To collect sign-ups: create a free form at https://formspree.io and replace YOUR_FORM_ID below. -->
-        <form class="jform" id="jform" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
-          <label for="j-email" class="sr">Email address</label>
-          <input id="j-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
-          <input type="hidden" name="ritual" id="j-ritual">
-          <button type="submit" class="btn solid" id="j-btn">Join <svg viewBox="0 0 18 10" fill="none" stroke="currentColor"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
-        </form>
-        <p class="jmsg" id="jmsg" role="status"></p>
-        <p class="small">We respect your inbox. Unsubscribe at any time.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FOOTER ================= -->
-<style>
-footer{background:var(--navy);color:#c9d3dd;text-align:center;padding:34px 20px;font-size:13.5px}
-footer img{height:34px;width:auto;margin:0 auto 14px}
-</style>
-<footer>
-  <img src="/assets/images/logo-white.png" alt="Rosaleigh">
-  <div>© 2026 Rosaleigh. All rights reserved.</div>
-</footer>
-
+  </main>
+  <footer>© 2026 Rosaleigh. All rights reserved.</footer>
+</div>
 <script>
 {
-  // ======== SETTINGS ========
-  // Launch date for the countdown, e.g. '2027-03-01T10:00:00'. Leave empty to hide the countdown.
-  const LAUNCH_DATE = '';
-  // ==========================
-
-  const $ = id => document.getElementById(id);
-  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ---------- Countdown ---------- */
-  if (LAUNCH_DATE) {
-    const end = new Date(LAUNCH_DATE).getTime();
-    const tick = () => {
-      const s = Math.max(0, Math.floor((end - Date.now()) / 1000));
-      $('cd-d').textContent = Math.floor(s / 86400);
-      $('cd-h').textContent = String(Math.floor(s % 86400 / 3600)).padStart(2, '0');
-      $('cd-m').textContent = String(Math.floor(s % 3600 / 60)).padStart(2, '0');
-      $('cd-s').textContent = String(s % 60).padStart(2, '0');
-    };
-    if (!isNaN(end)) { $('count').hidden = false; tick(); setInterval(tick, 1000); }
-  }
-
-  /* ---------- Parallax + golden sparkles ---------- */
-  const hero = document.querySelector('.hero'), bg = $('bg');
-  const cv = $('sparkle'), cx = cv.getContext('2d');
-  let W = 0, H = 0, parts = [];
-  const dpr = Math.min(devicePixelRatio || 1, 2);
-  const size = () => { W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); };
-  const heroRO = new ResizeObserver(size); heroRO.observe(hero); size();
-
-  const spawn = (x, y, burst) => {
-    const n = burst ? 16 : 2;
-    for (let i = 0; i < n; i++) {
-      const a = Math.random() * Math.PI * 2, sp = burst ? 1 + Math.random() * 3 : Math.random() * .6;
-      parts.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - (burst ? 0 : .4), r: 1 + Math.random() * 2.4, life: 1, d: .008 + Math.random() * .014 });
-    }
-    if (parts.length > 400) parts.splice(0, parts.length - 400);
-  };
-  const ambient = () => {
-    if (parts.length < 120 && Math.random() < .5) parts.push({ x: Math.random() * W, y: H + 10, vx: (Math.random() - .5) * .3, vy: -(.3 + Math.random() * .6), r: .8 + Math.random() * 1.8, life: 1, d: .0025 + Math.random() * .003 });
-  };
-  const draw = () => {
-    cx.clearRect(0, 0, W, H);
-    ambient();
-    for (const p of parts) {
-      p.x += p.vx; p.y += p.vy; p.vx *= .985; p.vy *= .985; p.life -= p.d;
-      if (p.life <= 0) continue;
-      const g = cx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4);
-      g.addColorStop(0, `rgba(255,240,210,${p.life})`);
-      g.addColorStop(.4, `rgba(230,196,143,${p.life * .6})`);
-      g.addColorStop(1, 'rgba(230,196,143,0)');
-      cx.fillStyle = g; cx.beginPath(); cx.arc(p.x, p.y, p.r * 4, 0, Math.PI * 2); cx.fill();
-    }
-    parts = parts.filter(p => p.life > 0);
-    requestAnimationFrame(draw);
-  };
-  if (!calm) {
-    requestAnimationFrame(draw);
-    hero.addEventListener('pointermove', e => {
-      const b = hero.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
-      spawn(x, y, false);
-      if (innerWidth > 760) bg.style.transform = `translate(${(x / W - .5) * -18}px,${(y / H - .5) * -12}px) scale(1.02)`;
-    });
-    hero.addEventListener('pointerdown', e => {
-      const b = hero.getBoundingClientRect(); spawn(e.clientX - b.left, e.clientY - b.top, true);
-    });
-  }
-
-  /* ---------- Ingredients ---------- */
-  const ING = {
-    pdrn:      { name: 'PDRN',      tag: 'Skin regeneration & repair',       text: 'Purified DNA fragments that support the skin\'s natural repair, for a smoother, plumper and refreshed look.' },
-    exosomes:  { name: 'Exosomes',  tag: 'Cellular renewal & resilience',    text: 'Tiny messengers that support the skin\'s natural renewal, helping it feel stronger and look fresher.' },
-    ceramides: { name: 'Ceramides', tag: 'Barrier support & hydration',      text: 'Skin-identical lipids that reinforce the barrier and lock in moisture for lasting comfort.' },
-    retinal:   { name: 'Retinal',   tag: 'Smoother, firmer, more even skin', text: 'A fast-acting form of vitamin A that visibly smooths lines and refines texture. Best used in the evening, with SPF by day.' },
-    nmn:       { name: 'NMN',       tag: 'Cellular energy & vitality',       text: 'Supports skin cells\' natural energy to help tired, dull skin look brighter and more vital.' },
-    peptides:  { name: 'Peptides',  tag: 'Collagen support & firmness',      text: 'Amino-acid messengers that support the skin\'s own collagen for a firmer, bouncier look.' }
-  };
-  const img = k => `/assets/images/ingredient-${k}.png`;
-  const arrow = '<svg viewBox="0 0 18 10" fill="none" stroke="currentColor"><path d="M0 5h17M13 1l4 4-4 4"/></svg>';
-
-  $('flip').innerHTML = Object.entries(ING).map(([k, v], i) => `
-    <li><button type="button" aria-pressed="false" aria-label="${v.name}: ${v.tag}">
-      <span class="face front"><img src="${img(k)}" alt="" style="animation-delay:${-i}s"><b>${v.name}</b><small>Tap to reveal</small></span>
-      <span class="face rear"><b>${v.name}</b><span>${v.tag}</span></span>
-    </button></li>`).join('');
-  $('flip').addEventListener('click', e => {
-    const b = e.target.closest('button'); if (b) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
-  });
-
-  /* ---------- Quiz ---------- */
-  const QUESTIONS = [
-    { q: 'What would you most like to change?', a: [
-      ['Fine lines and texture', { retinal: 3, peptides: 1 }],
-      ['Loss of firmness',       { peptides: 3, exosomes: 1 }],
-      ['Dullness and fatigue',   { nmn: 3, pdrn: 1 }],
-      ['Dryness or sensitivity', { ceramides: 3, pdrn: 1 }] ] },
-    { q: 'How does your skin usually feel?', a: [
-      ['Dry or tight',            { ceramides: 2 }],
-      ['Tired or lacklustre',     { nmn: 2, exosomes: 1 }],
-      ['Easily stressed',         { pdrn: 2, ceramides: 1 }],
-      ['Changing with time',      { exosomes: 2, peptides: 1 }] ] },
-    { q: 'What does your ideal ritual look like?', a: [
-      ['A calm evening routine',      { retinal: 2, pdrn: 1 }],
-      ['A quick, glowing morning',    { nmn: 2, ceramides: 1 }],
-      ['Simple and gentle',           { ceramides: 2, peptides: 1 }],
-      ['The most advanced I can get', { exosomes: 2, pdrn: 1 }] ] }
+  // Messages shown one after another. Edit or add lines here.
+  const MESSAGES = [
+    'Sourcing the finest ingredients',
+    'Perfecting our formulas',
+    'Testing for safety and results',
+    'Crafting our signature jars',
+    'Preparing your skincare ritual',
+    'Launching soon'
   ];
-  let step = 0, picks = [];
-  const card = $('qcard');
-
-  function showQ() {
-    const Q = QUESTIONS[step];
-    card.innerHTML = `
-      <div class="prog"><span>Question ${step + 1} of ${QUESTIONS.length}</span><div class="bar"><i style="transform:scaleX(${(step + 1) / QUESTIONS.length})"></i></div></div>
-      <div class="q">
-        <h3>${Q.q}</h3>
-        <div class="opts">${Q.a.map((o, i) => `<button type="button" data-i="${i}"><b>${'abcd'[i]}</b>${o[0]}</button>`).join('')}</div>
-        ${step ? '<button type="button" class="qback" data-back>← Back</button>' : ''}
-      </div>`;
-  }
-  function showResult() {
-    const score = {};
-    picks.forEach((p, s) => Object.entries(QUESTIONS[s].a[p][1]).forEach(([k, v]) => score[k] = (score[k] || 0) + v));
-    const [a, b] = Object.entries(score).sort((x, y) => y[1] - x[1]).map(x => x[0]);
-    const A = ING[a], B = ING[b];
-    $('j-ritual').value = A.name + ' + ' + B.name;
-    card.innerHTML = `
-      <div class="prog"><span>Your Ritual</span><div class="bar"><i style="transform:scaleX(1)"></i></div></div>
-      <div class="result">
-        <div class="orbs"><img src="${img(a)}" alt="${A.name}"><img class="second" src="${img(b)}" alt="${B.name}"></div>
-        <div>
-          <p class="eyebrow"><span class="dot"></span>Your Rosaleigh Ritual</p>
-          <h3>${A.name} + ${B.name}</h3>
-          <p class="tag">${A.tag}</p>
-          <p>${A.text}</p>
-          <p>Paired with <b>${B.name}</b> for ${B.tag.toLowerCase()}.</p>
-          <div class="row">
-            <a href="#join" class="btn solid">Get Early Access ${arrow}</a>
-            <button type="button" class="btn line" data-again>Retake Quiz</button>
-          </div>
-        </div>
-      </div>`;
-  }
-  card.addEventListener('click', e => {
-    const o = e.target.closest('[data-i]'), back = e.target.closest('[data-back]'), again = e.target.closest('[data-again]');
-    if (o) { picks[step] = +o.dataset.i; step++; step < QUESTIONS.length ? showQ() : showResult(); }
-    if (back) { step--; showQ(); }
-    if (again) { step = 0; picks = []; showQ(); }
-  });
-  showQ();
-
-  /* ---------- Waitlist ---------- */
-  const form = $('jform'), msg = $('jmsg'), em = $('j-email');
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    msg.className = 'jmsg'; msg.textContent = '';
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) { msg.className = 'jmsg err'; msg.textContent = 'Please enter a valid email address.'; em.focus(); return; }
-    if (form.action.includes('YOUR_FORM_ID')) { msg.className = 'jmsg err'; msg.textContent = 'Sign-ups open very soon. Please check back shortly.'; return; }
-    $('j-btn').disabled = true;
-    try {
-      const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-      if (!r.ok) throw new Error('failed');
-      form.reset(); msg.className = 'jmsg ok'; msg.textContent = 'Thank you — you\'re on the list. We\'ll be in touch soon.';
-    } catch (x) { msg.className = 'jmsg err'; msg.textContent = 'Sorry, something went wrong. Please try again.'; }
-    finally { $('j-btn').disabled = false; }
-  });
-
-  /* ---------- Reveal on scroll ---------- */
-  const revealIO = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); revealIO.unobserve(x.target); } }), { threshold: .15 });
-  document.querySelectorAll('.reveal').forEach(el => revealIO.observe(el));
+  const el = document.getElementById('msg');
+  let i = 0;
+  setInterval(() => {
+    el.classList.add('out');
+    setTimeout(() => { i = (i + 1) % MESSAGES.length; el.textContent = MESSAGES[i]; el.classList.remove('out'); }, 600);
+  }, 3200);
 }
 </script>
 </body>
