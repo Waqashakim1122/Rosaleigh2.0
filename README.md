@@ -9,12 +9,14 @@ rosaleigh-website/
 ├── index.html              Home page
 ├── story.html              Our Story page
 ├── shop.html               Shop All page (product grid, filters, sort)
+├── ingredients.html        Our Science / Ingredients page
 ├── contact.html            Contact Us page (contact details + form)
 ├── css/
 │   ├── style.css           Shared styles + home page
 │   ├── inner.css           Navy header + shared parts of inner pages
 │   ├── story.css           Story page
 │   ├── shop.css            Shop All page
+│   ├── ingredients.css     Ingredients page
 │   └── contact.css         Contact page
 ├── js/
 │   ├── main.js             Mobile menu, bag counter, ingredient list
@@ -27,7 +29,7 @@ rosaleigh-website/
 └── README.md
 ```
 
-New pages (our-science.html, the-ritual.html …) go in the main folder next to `index.html`. They use the same `css/style.css` and `js/main.js`.
+New pages (the-ritual.html …) go in the main folder next to `index.html`. They use the same `css/style.css` and `js/main.js`.
 
 ## View it on your computer
 
