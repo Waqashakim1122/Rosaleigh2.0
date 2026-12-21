@@ -5,7 +5,24 @@
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/coming-soon",
+      "permanent": false
+    },
+    {
+      "source": "/((?!assets/|css/|js/|coming-soon).+)",
+      "destination": "/coming-soon",
+      "permanent": false
     }
   ]
 }

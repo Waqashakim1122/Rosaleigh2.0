@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosaleigh — Coming Soon</title>
+<meta name="description" content="Rosaleigh — advanced British skincare. Our new website is coming soon.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/assets/images/favicon.png">
+<style>
+:root{--navy:#0f2a44;--gold:#b08a57;--ink:#1d2a36}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:16px/1.6 'Jost','Helvetica Neue',Arial,sans-serif;color:var(--ink);background:#cfd9e3 url(/assets/images/hero.jpg) 72% center/cover no-repeat;-webkit-font-smoothing:antialiased}
+.page{min-height:100%;display:flex;flex-direction:column;background:linear-gradient(90deg,rgba(240,241,243,.9) 0%,rgba(240,241,243,.7) 40%,rgba(240,241,243,0) 62%)}
+header,footer{padding:28px clamp(20px,5vw,72px)}
+header img{height:clamp(32px,3.4vw,44px);width:auto;display:block}
+main{flex:1;display:flex;align-items:center;padding:20px clamp(20px,5vw,72px) 40px}
+.box{max-width:520px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin-bottom:20px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+h1{font:italic 400 clamp(44px,5.4vw,72px)/1.04 'Cormorant Garamond',Georgia,serif;color:var(--navy);margin-bottom:22px}
+p.lead{font-size:clamp(16px,1.4vw,18px);max-width:420px;margin-bottom:30px}
+.line{width:60px;height:1px;background:var(--gold);margin-bottom:22px}
+.small{font-size:14px;color:#4b5662;letter-spacing:.04em}
+footer{font-size:13px;color:#4b5662}
+@media(max-width:700px){
+  body{background-color:#e4e8ec;background-size:auto 44vh;background-position:66% 100%}
+  .page{background:linear-gradient(180deg,#eef0f2 0%,#eef0f2 52%,rgba(238,240,242,0) 64%)}
+  main{align-items:flex-start;padding-top:30px}
+  footer{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header><img src="/assets/images/logo.png" alt="Rosaleigh"></header>
+  <main>
+    <div class="box">
+      <p class="eyebrow"><span class="dot"></span>Coming Soon</p>
+      <h1>Something Beautiful Is Coming</h1>
+      <p class="lead">Our new website is being carefully crafted. Advanced British skincare, made with purpose, will be here very soon.</p>
+      <div class="line"></div>
+      <p class="small">Thank you for your patience.</p>
+    </div>
+  </main>
+  <footer>© 2026 Rosaleigh. All rights reserved.</footer>
+</div>
+</body>
+</html>
