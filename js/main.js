@@ -10,7 +10,7 @@
   ];
   const ing = document.getElementById('ing');
   if (ing) ing.innerHTML = items.map(([n,d],i) =>
-    `<li><img src="assets/images/ingredient-${n.toLowerCase()}.png" alt="${n} ingredient" loading="lazy"><h3>${n}</h3><p>${d}</p></li>`).join('');
+    `<li><img src="assets/images/ingredient-${n.toLowerCase()}.webp" alt="${n} ingredient" loading="lazy"><h3>${n}</h3><p>${d}</p></li>`).join('');
 
   const b = document.getElementById('burger'), m = document.getElementById('menu');
   if (b && m) b.addEventListener('click', () => {
