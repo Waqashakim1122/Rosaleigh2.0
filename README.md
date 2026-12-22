@@ -64,6 +64,18 @@ Double-click `index.html` to open it in your browser.
 
 You can also use FTP (for example FileZilla) and upload the same files into `public_html`.
 
+## Live site and preview
+
+- **`main` branch = the live site** that visitors see.
+- **`dev` branch = preview.** New work goes here first. Vercel gives it a private preview link (Vercel → project → **Deployments**, the one marked `dev`). When it is approved, `dev` is merged into `main`.
+- **Coming Soon mode:** to show only `coming-soon.html` again, add this to `vercel.json` on `main`:
+  ```json
+  "redirects": [
+    { "source": "/", "destination": "/coming-soon", "permanent": false },
+    { "source": "/((?!assets/|css/|js/|coming-soon).+)", "destination": "/coming-soon", "permanent": false }
+  ]
+  ```
+
 ## Put it live on Vercel (free, recommended)
 
 1. Go to https://vercel.com/signup and choose **Continue with GitHub** (use the GitHub account that owns this repository).
