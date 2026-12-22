@@ -1,22 +1,13 @@
 /* Rosaleigh — shared styles for inner pages (Story, Shop, Contact). Loads after style.css */
 
-/* Top bar + solid navy header */
-.top.dark{background:#0d2238;color:#fff}
-.top.dark li{border-color:rgba(255,255,255,.35);display:flex;align-items:center;gap:8px}
-.top.dark svg{width:17px;height:17px;fill:none;stroke:#e6c48f;stroke-width:1.4}
-.site-header{background:var(--navy);position:relative;z-index:5}
-.site-header .nav{padding-top:16px;padding-bottom:16px}
-.site-header .menu a,.site-header .icons,.site-header .burger{color:#fff}
-.site-header .menu a{display:inline-flex;align-items:center;gap:5px}
+/* Header: same light style as the home page */
+.site-header{position:relative;z-index:5;background:linear-gradient(180deg,#e6ecf2 0%,#eef0f1 60%,#f3efea 100%);border-bottom:1px solid #e2d8cc}
+.site-header .nav{padding-top:22px;padding-bottom:22px}
 .site-header .menu a.active::after{transform:scaleX(1)}
-.site-header .menu .caret{width:9px;height:9px;stroke:currentColor;fill:none;stroke-width:1.6}
-.site-header .icons .count{background:#e6c48f;color:var(--navy);font-weight:600}
-@media(max-width:1080px){.site-header .menu{background:var(--navy)}.site-header .menu a{border-color:rgba(255,255,255,.15)}}
+.inner .site-header .wrap{max-width:1240px;padding-inline:clamp(18px,5vw,64px)}
 
 /* Inner pages: wider content */
 .inner .wrap{max-width:1480px;padding-inline:clamp(18px,3.7vw,56px)}
-.inner .site-header .menu{gap:clamp(16px,2.6vw,40px)}
-.inner .site-header .menu a{white-space:nowrap;font-size:13px}
 
 /* Shared inner-page pieces */
 .num{font:500 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
@@ -32,4 +23,3 @@
 .cta p{margin:0 0 20px;font-size:16px;color:#eef2f6}
 .cta .ghost{color:#fff;font-size:13px;padding:11px 22px}
 .cta .ghost:hover{background:#fff;color:var(--navy)}
-@media(max-width:640px){.top.dark li:not(:first-child){display:none}}

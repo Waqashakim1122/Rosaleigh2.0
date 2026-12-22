@@ -2,18 +2,20 @@
 // Edit the product list below: names, categories, sizes, prices and photos.
 {
   const products = [
-    { id: 'radiance-aqua-cream',    name: 'Radiance+ Aqua de Face Cream', cat: 'Moisturisers', size: '30g',   price: 68, badge: 'Bestseller',
-      desc: 'A weightless, hydrating cream for a fresh and luminous finish.' },
-    { id: 'radiance-nourish-cream', name: 'Radiance+ Nourish Cream',      cat: 'Moisturisers', size: '50ml',  price: 82, badge: '',
-      desc: 'A rich, cushioning cream for firmer, more resilient-looking skin.' },
-    { id: 'egf-fusion-serum',       name: 'EGF Fusion Serum',             cat: 'Serums',       size: '30ml',  price: 95, badge: 'New',
-      desc: 'A concentrated serum for smoother, renewed-looking skin.' },
-    { id: 'signature-cream',        name: 'Rosaleigh Signature Cream',    cat: 'Moisturisers', size: '50ml',  price: 74, badge: '',
-      desc: 'An everyday cream that supports the skin barrier for lasting comfort.' },
-    { id: 'heritage-balm',          name: 'Heritage Tallow Balm',         cat: 'Balms',        size: '60ml',  price: 48, badge: '',
-      desc: 'A traditional, deeply nourishing balm inspired by British heritage.' },
-    { id: 'cleansing-balm',         name: 'Silk Cleansing Balm',          cat: 'Balms',        size: '100ml', price: 42, badge: '',
-      desc: 'Melts away make-up and impurities, leaving skin soft and comfortable.' }
+    { id: 'radiance-night-cream',     name: 'Radiance+ Night Cream',            cat: 'Moisturisers', size: '50g',  price: 78, badge: '',
+      desc: 'A rich overnight cream that works while you sleep, for brighter, more radiant-looking skin by morning.' },
+    { id: 'radiance-spf50-day-cream', name: 'Radiance+ SPF 50 Day Cream',       cat: 'Moisturisers', size: '50g',  price: 72, badge: '',
+      desc: 'A daily moisturiser with SPF 50 that hydrates and protects skin from the sun.' },
+    { id: 'retinal-eye-cream',        name: 'Retinal Eye Cream',                cat: 'Eye Care',     size: '20g',  price: 58, badge: '',
+      desc: 'A gentle retinal eye cream to help smooth the look of fine lines around the eyes. Use in the evening.' },
+    { id: 'cleansing-balm',           name: 'Cleansing Balm',                   cat: 'Cleansers',    size: '100g', price: 42, badge: '',
+      desc: 'Melts away make-up and impurities, leaving skin soft, clean and comfortable.' },
+    { id: 'heritage-tallow-balm',     name: 'Heritage Tallow Balm',             cat: 'Balms',        size: '100g', price: 48, badge: '',
+      desc: 'A traditional, deeply nourishing balm inspired by British heritage, for dry and thirsty skin.' },
+    { id: 'heritage-tallow-cream',    name: 'Heritage Tallow Cream',            cat: 'Moisturisers', size: '100g', price: 52, badge: '',
+      desc: 'A softer, whipped tallow cream for everyday nourishment and lasting comfort.' },
+    { id: 'magnesium-zinc-cream',     name: 'Magnesium & Zinc Foot & Leg Cream', cat: 'Body',        size: '100g', price: 38, badge: '',
+      desc: 'A comforting cream with magnesium and zinc to soften and soothe tired feet and legs.' }
   ];
 
   const cats = ['All', ...new Set(products.map(p => p.cat))];
